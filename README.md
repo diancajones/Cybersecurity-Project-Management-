@@ -9,7 +9,7 @@ Six months (26 weeks), $500,000 baseline budget, 25 tasks, five project phases: 
 
 ## Explore
 - [Project register](data/project-register.csv): tasks, owners, planned weeks, costs, progress, dependencies and risks.
-- [Dashboard source](index.html) — public Pages activation pending.
+- [Interactive dashboard](https://diancajones.github.io/Cybersecurity-Project-Management-/) · [Dashboard source](index.html) — Pages activation reported complete; independent browser testing pending.
 - [Executive summary](docs/executive-summary.md)
 
 ## Reporting methodology
