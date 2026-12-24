@@ -19,7 +19,7 @@
 "PM-018","Monitoring & Controlling","Coordinate change approvals","Change Manager","9","22","10000","5000","50","PM-010","","In progress"
 "PM-019","Monitoring & Controlling","Validate completed remediation","Security Assurance","13","22","20000","8000","30","PM-011","Evidence completeness","In progress"
 "PM-020","Monitoring & Controlling","Conduct stakeholder status reviews","Project Lead","9","22","10000","5000","50","PM-010","","In progress"
-"PM-021","Closure","Complete final validation","Security Assurance","23","24","10000","0","0","PM-012; PM-013; PM-014; PM-015; PM-019","","Not started"
+"PM-021","Closure","Complete final validation","Security Assurance","23","24","5000","0","0","PM-012; PM-013; PM-014; PM-015; PM-019","","Not started"
 "PM-022","Closure","Obtain operational acceptance","Operations Lead","24","25","5000","0","0","PM-021","","Not started"
 "PM-023","Closure","Transition support documentation","Service Operations","23","25","5000","0","0","PM-012; PM-013; PM-014; PM-015","","Not started"
 "PM-024","Closure","Reconcile costs and lessons learned","Project Lead","25","26","5000","0","0","PM-017; PM-022; PM-023","","Not started"
